@@ -1,0 +1,3 @@
+Amina;electronics;completed;15000;ORD-101
+Daniyar;books;cancelled;4500;ORD-102
+Mira;home;processing;8200;ORD-103
